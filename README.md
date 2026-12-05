@@ -8,7 +8,8 @@ Bu depo, C# temellerinden başlayarak Nesne Yönelimli Programlama (OOP) ve Veri
 * Temel Veri Yapıları (Linked List, Stack, Queue, Tree, Hash Table) ve Algoritma Analizi
 
 ## 📂 Proje İçeriği
-* **`Lesson1/`**: C# temelleri, veri tipleri, tür dönüşümleri ve *Spor Salonu Kayıt Sistemi* konsol uygulaması
+* **Lesson1/:** C# temelleri, veri tipleri, tür dönüşümleri ve *Spor Salonu Kayıt Sistemi* konsol uygulaması
+* **Lesson 2/:** Karar yapıları (`if-else`), `TryParse` giriş doğrulaması ve *Dört İşlem Hesap Makinesi* konsol uygulaması
 
 ## 🛠️ Kullanılan Teknolojiler
 * **Dil:** C# (.NET)
